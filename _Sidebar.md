@@ -1,1 +1,1 @@
-![MOSNE FF](screenshot.png)
+![MOSNE FF](https://github.com/mosne/mosne_ff/raw/master/screenshot.png)
