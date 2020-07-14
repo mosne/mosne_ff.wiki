@@ -20,8 +20,8 @@ $ git clone -b master https://github.com/WordPress-Coding-Standards/WordPress-Co
 #### Configuring PHPCS
 Set the ABSOLUTE path to thw wpcs folder and the default rules.
 ```bash
-$ phpcs --config-set installed_paths /User/[your_user_name]/wpcs
-$ phpcs --config-set default_standard WordPress-Extra
+$ sudo phpcs --config-set installed_paths /User/[your_user_name]/wpcs
+$ sudo phpcs --config-set default_standard WordPress-Extra
 ```
 Verify your configuration:
 ```bash
